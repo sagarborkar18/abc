@@ -1,0 +1,2 @@
+To test if the installation was successful, or if you already have "MySQL Connector" installed, 
+create a Python page with the following content:
